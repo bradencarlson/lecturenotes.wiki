@@ -1,0 +1,7 @@
+# Introduction
+
+This LaTeX class, and it's accompanying style file, provide the Notes class as well as several convenient commands for math mode. 
+
+The Notes class provides a way to manage skeleton lecture notes and full lecture notes in a single TeX file. This is done through a command which takes several blocks of TeX code and presents them differently based on whether or not the 'presentation' option is specified. In `presentation` mode, the lecture notes are oriented landscape on the page, and two columns are placed on each page. The first of these columns is (by default) 7.25 inches wide, and displays the skeleton notes as specified by the user's TeX.  The second column displays user defined comments aligned with the skeleton notes. This can be used to specify key steps to mention to students, to jot down what the final answer should be of a long calculation, or any other note that the lecturer wished to create for themselves. 
+
+When the `nopresentation` option is specified, the skeleton notes are displayed in protrait orientation, along with filled in notes that are hidden during `presentation` mode. This allows the lecturer to provide a filled out copy of the lecture notes after the lecture has been given, if desired.
